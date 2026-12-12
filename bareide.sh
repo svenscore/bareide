@@ -184,6 +184,7 @@ set -g window-active-style bg=$ACTIVE_PANE_BG
 set -g mouse on
 set -g set-clipboard on
 set -g allow-passthrough on
+set -as terminal-overrides ',xterm-256color:Ms=\E]52;c;%p2%s\7'
 set -g history-limit 10000
 setw -g mode-keys vi
 bind-key -T copy-mode-vi v send-keys -X begin-selection
