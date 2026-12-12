@@ -162,7 +162,7 @@ set-window-option -g window-status-current-format ' bareide: $(id -un)@#h #S '
 set -g status-justify absolute-centre
 set -g status-left ''
 set -g status-left-length 80
-set -g status-right ' #(cd #{pane_current_path} && git branch --show-current 2>/dev/null) %H:%M '
+set -g status-right ' %H:%M '
 set -g status-right-length 50
 set -g focus-events on
 set -g set-titles on
